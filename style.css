@@ -11,13 +11,15 @@ body {
     color: white;
     font-family: 'Poppins', sans-serif;
 }
+
 .code {
     position: sticky;
     top: 0;
     z-index: 1;
 }
+
 nav {
-    height: 65px;
+    height: 67px;
     width: 100%;
     background-color: rgb(7, 7, 71);
     display: flex;
@@ -47,6 +49,8 @@ nav ul li:hover {
 }
 
 .first {
+    height: 400px;
+    width: 100%;
     display: flex;
     justify-content: space-around;
     margin: 23px 0;
@@ -61,7 +65,9 @@ nav ul li:hover {
     margin: 89px 8px;
     font-size: 45px;
 
+
 }
+
 #element {
     color: #ad34ad;
 }
@@ -76,14 +82,17 @@ nav ul li:hover {
     align-items: center;
     height: 353px;
     position: relative;
-    top: 68px;
-
+    right: 0;
+    top: 60px;
 }
 
 .rightsection img {
     height: 49vh;
     width: 500px;
+   
+
 }
+
 
 hr {
     border: 2px solid #15154d;
@@ -95,7 +104,7 @@ hr {
 }
 
 .box {
-    height: 400px;
+    height: 300px;
     width: 70%;
     margin: auto;
     display: flex;
@@ -104,30 +113,37 @@ hr {
     border-top-color: white;
 }
 
+.section1 .box h3 {
+    width: 50%;
+    line-height:7vh;
+}
+
 .box h3 {
     margin-top: 0.5cm;
 }
 
 .section2 {
-    height: 7cm;
+    height: 400px;
     width: 100%;
-    background-color: #0c0c2f;
+    background-color:#050530;
+    overflow: hidden;
+    position: relative;
+}
+
+.section2 .card {
     display: flex;
+    justify-content: space-around;
+    align-items: center;
 }
 
-.section2 ul li {
-    list-style: none;
-    margin-bottom: 8px;
+.section2 .card div {
+    height: 200px;
+    width: 300px;
+    background-color: #6262b0;
+    margin-top: 100px;
+    animation-name: ;
+    animation-duration: inherit;
 }
-
-.section2 div {
-    height: 164px;
-    width: 206px;
-    margin: auto;
-    padding: 9px;
-
-}
-
 .end {
     height: 50px;
     width: 100%;
